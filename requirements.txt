@@ -1,0 +1,13 @@
+beautifulsoup4
+faiss-cpu
+groq
+langchain-text-splitters
+numpy
+openai
+python-dotenv
+ragas
+rank-bm25
+requests
+sentence-transformers
+streamlit
+transformers

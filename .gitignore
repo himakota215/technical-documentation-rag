@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded and generated data
+data/raw/
+data/processed/
+data/evaluation/ragas_results.json
+vectorstore/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

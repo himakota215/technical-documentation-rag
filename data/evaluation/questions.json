@@ -1,0 +1,182 @@
+[
+  {
+    "question": "What method does every enum get that returns all its constants?",
+    "technology": "java",
+    "relevant_urls": [
+      "https://dev.java/learn/language/oop/classes-objects/enums/"
+    ],
+    "keyword": "values()",
+    "ground_truth": "The values() method returns an array of the enum's constants."
+  },
+  {
+    "question": "Which class do all Java enums implicitly extend?",
+    "technology": "java",
+    "relevant_urls": [
+      "https://dev.java/learn/language/oop/classes-objects/enums/"
+    ],
+    "keyword": "java.lang.Enum",
+    "ground_truth": "All enums implicitly extend java.lang.Enum."
+  },
+  {
+    "question": "Can an enum have a constructor?",
+    "technology": "java",
+    "relevant_urls": [
+      "https://dev.java/learn/language/oop/classes-objects/enums/"
+    ],
+    "keyword": "constructor",
+    "ground_truth": "Yes, an enum can declare a constructor that receives the arguments of each constant."
+  },
+  {
+    "question": "Where in a component am I allowed to call useState?",
+    "technology": "react",
+    "relevant_urls": [
+      "https://react.dev/reference/react/useState"
+    ],
+    "keyword": "top level",
+    "ground_truth": "Only at the top level of a component or custom Hook, not in loops or conditions."
+  },
+  {
+    "question": "What does the cleanup function of an Effect do?",
+    "technology": "react",
+    "relevant_urls": [
+      "https://react.dev/reference/react/useEffect"
+    ],
+    "keyword": "cleanup",
+    "ground_truth": "It undoes or stops what the setup did, and runs before the Effect re-runs and on unmount."
+  },
+  {
+    "question": "Why do list items need a key in React?",
+    "technology": "react",
+    "relevant_urls": [
+      "https://react.dev/learn"
+    ],
+    "keyword": "key",
+    "ground_truth": "Keys identify items among their siblings so React can track changes to the list."
+  },
+  {
+    "question": "When is a default argument value evaluated in Python?",
+    "technology": "python",
+    "relevant_urls": [
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "keyword": "only once",
+    "ground_truth": "Once, when the function is defined."
+  },
+  {
+    "question": "What are list comprehensions used for?",
+    "technology": "python",
+    "relevant_urls": [
+      "https://docs.python.org/3/tutorial/datastructures.html"
+    ],
+    "keyword": "concise",
+    "ground_truth": "They give a concise way to create lists."
+  },
+  {
+    "question": "What is the finally clause for?",
+    "technology": "python",
+    "relevant_urls": [
+      "https://docs.python.org/3/tutorial/errors.html"
+    ],
+    "keyword": "finally",
+    "ground_truth": "It runs cleanup actions whether or not an exception occurred."
+  },
+  {
+    "question": "What kind of injection does Spring Boot generally recommend?",
+    "technology": "spring_boot",
+    "relevant_urls": [
+      "https://docs.spring.io/spring-boot/reference/using/spring-beans-and-dependency-injection.html"
+    ],
+    "keyword": "constructor injection",
+    "ground_truth": "Constructor injection."
+  },
+  {
+    "question": "How can Spring Boot find my beans automatically?",
+    "technology": "spring_boot",
+    "relevant_urls": [
+      "https://docs.spring.io/spring-boot/reference/using/spring-beans-and-dependency-injection.html"
+    ],
+    "keyword": "@ComponentScan",
+    "ground_truth": "By using @ComponentScan."
+  },
+  {
+    "question": "What if a bean has more than one constructor?",
+    "technology": "spring_boot",
+    "relevant_urls": [
+      "https://docs.spring.io/spring-boot/reference/using/spring-beans-and-dependency-injection.html"
+    ],
+    "keyword": "@Autowired",
+    "ground_truth": "The constructor Spring should use must be marked with @Autowired."
+  },
+  {
+    "question": "How do I turn an enum constant's name, given as text, back into the constant?",
+    "technology": "java",
+    "relevant_urls": [
+      "https://dev.java/learn/language/oop/classes-objects/enums/"
+    ],
+    "keyword": "valueOf",
+    "ground_truth": "Use the valueOf(String) method."
+  },
+  {
+    "question": "How can I find an enum constant's position in its declaration?",
+    "technology": "java",
+    "relevant_urls": [
+      "https://dev.java/learn/language/oop/classes-objects/enums/"
+    ],
+    "keyword": "ordinal",
+    "ground_truth": "Call ordinal(), which returns the zero-based position."
+  },
+  {
+    "question": "How can I avoid recreating the initial state on every render?",
+    "technology": "react",
+    "relevant_urls": [
+      "https://react.dev/reference/react/useState"
+    ],
+    "keyword": "initializer",
+    "ground_truth": "Pass an initializer function to useState instead of the result of calling it."
+  },
+  {
+    "question": "How do I make an Effect run only after the first mount?",
+    "technology": "react",
+    "relevant_urls": [
+      "https://react.dev/reference/react/useEffect"
+    ],
+    "keyword": "empty",
+    "ground_truth": "Pass an empty dependency array, assuming the Effect uses no reactive values. Development Strict Mode runs an extra setup and cleanup cycle."
+  },
+  {
+    "question": "How can a file tell whether it is being run directly or imported?",
+    "technology": "python",
+    "relevant_urls": [
+      "https://docs.python.org/3/tutorial/modules.html"
+    ],
+    "keyword": "__main__",
+    "ground_truth": "Check whether __name__ equals \"__main__\"."
+  },
+  {
+    "question": "What is the difference between class variables and instance variables?",
+    "technology": "python",
+    "relevant_urls": [
+      "https://docs.python.org/3/tutorial/classes.html"
+    ],
+    "keyword": "class variable",
+    "ground_truth": "Class variables are shared by all instances, while instance variables belong to one instance."
+  },
+  {
+    "question": "Which annotations does @SpringBootApplication combine?",
+    "technology": "spring_boot",
+    "relevant_urls": [
+      "https://docs.spring.io/spring-boot/reference/using/using-the-springbootapplication-annotation.html"
+    ],
+    "keyword": "@EnableAutoConfiguration",
+    "ground_truth": "@SpringBootConfiguration, @EnableAutoConfiguration and @ComponentScan."
+  },
+  {
+    "question": "How do I choose which profile is active?",
+    "technology": "spring_boot",
+    "relevant_urls": [
+      "https://docs.spring.io/spring-boot/reference/features/profiles.html"
+    ],
+    "keyword": "spring.profiles.active",
+    "ground_truth": "Set the spring.profiles.active property."
+  }
+]
